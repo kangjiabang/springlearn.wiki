@@ -3,3 +3,6 @@ RibbonLoadBalancerClient
 
 具体规则：
 AbstractLoadBalancerRule 子类
+
+类中会开启pingTask进行ping操作
+BaseLoadBalancer
