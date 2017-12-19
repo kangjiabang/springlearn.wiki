@@ -9,3 +9,6 @@ BaseLoadBalancer
 
 加载RibbonLoadBalancer地方：
 RibbonClientConfiguration ——》ribbonLoadBalancer
+
+restTemplate结合Ribbon地方
+LoadBalancerAutoConfiguration
