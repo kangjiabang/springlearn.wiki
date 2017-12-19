@@ -1,0 +1,5 @@
+负载均衡处理类
+RibbonLoadBalancerClient
+
+具体规则：
+AbstractLoadBalancerRule 子类
